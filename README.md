@@ -1,6 +1,12 @@
-##Summary
+<!-- This is the markdown template for the final project of the Building AI course, 
+created by Reaktor Innovations and University of Helsinki. 
+Copy the template, paste it to your GitHub README and edit! -->
+
+# Vastu Home
 
 Final project for the Building AI course
+
+## Summary
 The objective is to allow anyone to design their dream house by entering plot dimensions, selecting the number of rooms, choosing directions and applying traditional Indian Vastu Shastra principles.
 # **Project: Vastu – Design Your Dream Home**
 
